@@ -1,0 +1,3 @@
+Total Least Squares Parameters (Line 1):
+Slope = 1.1844741949657593
+Intercept = -5.987870507983499

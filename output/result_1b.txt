@@ -1,0 +1,4 @@
+RANSAC Line Parameters:
+Line 1: Slope = [1.18447419], Intercept = -5.987870507983498
+Line 2: Slope = [0.99902519], Intercept = 0.9847970717200598
+Line 3: Slope = [-0.51075653], Intercept = 2.0514087869241657
